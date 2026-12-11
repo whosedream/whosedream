@@ -38,6 +38,7 @@
 
 #### 💻 Open Source Contributions
 
+- 🦌 **[`bytedance/deer-flow#9123`](https://github.com/bytedance/deer-flow/pull/9123)** — Built the channel inbound-ingest `httpx.AsyncClient` lazily and off the Gateway asyncio event loop (`asyncio.to_thread`), skipping synchronous TLS trust-store loads for inline-byte attachments.
 - 🐋 **[`stablyai/orca#61193`](https://github.com/stablyai/orca/pull/61193)** *(from [#54832](https://github.com/stablyai/orca/pull/54832))* — Declarative `left`/`right` alignment for plugin `statusBarItems`, Manifest v2 schema & engine-floor gating, and display-only update approval.
 - ⚡ **[`NousResearch/hermes-agent#166303`](https://github.com/NousResearch/hermes-agent/pull/166303)** *(from [#166259](https://github.com/NousResearch/hermes-agent/pull/166259))* — Preserved static system-prompt cache prefixes on non-routed background review forks for parent prompt-cache parity.
 - 🧪 **[`QwenLM/qwen-code#19500`](https://github.com/QwenLM/qwen-code/pull/19500)** — Hardened the browser-use native-host test harness against uncaught stdin `EPIPE` and child-exit teardown races.
